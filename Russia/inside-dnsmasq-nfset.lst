@@ -1,3 +1,10 @@
+nftset=/radarr.video/4#inet#fw4#vpn_domains
+nftset=/sonarr.tv/4#inet#fw4#vpn_domains
+nftset=/fanart.tv/4#inet#fw4#vpn_domains
+nftset=/omdbapi.com/4#inet#fw4#vpn_domains
+nftset=/imdb.com/4#inet#fw4#vpn_domains
+nftset=/trakt.tv/4#inet#fw4#vpn_domains
+nftset=/githubusercontent.com/4#inet#fw4#vpn_domains
 nftset=/.ua/4#inet#fw4#vpn_domains
 nftset=/10minutemail.com/4#inet#fw4#vpn_domains
 nftset=/1337x.to/4#inet#fw4#vpn_domains
